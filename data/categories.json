@@ -1,0 +1,9 @@
+
+[
+  { "name": "Lunch", "short_name": "L" },
+  { "name": "Dinner", "short_name": "D" },
+  { "name": "Sushi", "short_name": "S" },
+  { "name": "Soup", "short_name": "SP" },
+  { "name": "Appetizers", "short_name": "A" },
+  { "name": "Desserts", "short_name": "DS" }
+]

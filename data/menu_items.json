@@ -1,0 +1,44 @@
+{
+  "L": {
+    "category": { "short_name": "L", "name": "Lunch" },
+    "menu_items": [
+      { "id": 1, "short_name": "L1", "name": "Lunch Combo 1", "description": "Chicken with rice", "price_small": 5.99, "price_large": 8.99 },
+      { "id": 2, "short_name": "L2", "name": "Lunch Combo 2", "description": "Beef with noodles", "price_small": 6.49, "price_large": 9.49 }
+    ]
+  },
+  "D": {
+    "category": { "short_name": "D", "name": "Dinner" },
+    "menu_items": [
+      { "id": 1, "short_name": "D1", "name": "Dinner Special 1", "description": "Pork with vegetables", "price_large": 12.99 },
+      { "id": 2, "short_name": "D2", "name": "Dinner Special 2", "description": "Shrimp with fried rice", "price_large": 13.99 }
+    ]
+  },
+  "S": {
+    "category": { "short_name": "S", "name": "Sushi" },
+    "menu_items": [
+      { "id": 1, "short_name": "S1", "name": "Salmon Roll", "description": "Fresh salmon with rice and seaweed", "price_large": 10.99 },
+      { "id": 2, "short_name": "S2", "name": "Tuna Roll", "description": "Tuna with rice and seaweed", "price_large": 11.99 }
+    ]
+  },
+  "SP": {
+    "category": { "short_name": "SP", "name": "Soup" },
+    "menu_items": [
+      { "id": 1, "short_name": "SP1", "name": "Hot and Sour Soup", "description": "Spicy soup with tofu and mushrooms", "price_small": 3.99, "price_large": 6.99 },
+      { "id": 2, "short_name": "SP2", "name": "Wonton Soup", "description": "Soup with pork wontons", "price_small": 4.49, "price_large": 7.49 }
+    ]
+  },
+  "A": {
+    "category": { "short_name": "A", "name": "Appetizers" },
+    "menu_items": [
+      { "id": 1, "short_name": "A1", "name": "Spring Rolls", "description": "Crispy vegetarian spring rolls", "price_small": 2.99, "price_large": 5.99 },
+      { "id": 2, "short_name": "A2", "name": "Dumplings", "description": "Steamed dumplings with pork filling", "price_small": 3.99, "price_large": 6.99 }
+    ]
+  },
+  "DS": {
+    "category": { "short_name": "DS", "name": "Desserts" },
+    "menu_items": [
+      { "id": 1, "short_name": "DS1", "name": "Mango Pudding", "description": "Sweet mango pudding with cream", "price_large": 4.99 },
+      { "id": 2, "short_name": "DS2", "name": "Fried Ice Cream", "description": "Vanilla ice cream fried in a crispy shell", "price_large": 5.99 }
+    ]
+  }
+}
